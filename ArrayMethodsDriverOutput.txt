@@ -1,0 +1,10 @@
+Lab7 Pt2 - Let's continue to rumble :-)
+=======================================
+The last (or right most) index of 8 is: 6
+The last (or right most) index of 2 is: -1
+8s were located in the following indices {1, 2, 6}
+myArray[] is: {7, 8, 8, 3, 4, 9, 8, 7}
+copyOfMyArray[] is: {7, 8, 8, 3, 4, 9, 8, 7}
+myArray[] and copyOfMyArray[] are equal: true
+copyOfMyArray[] reversed is: {7, 8, 9, 4, 3, 8, 8, 7}
+myArray[] and copyOfMyArray[] are equal: false
